@@ -22,4 +22,4 @@ bin/kibana-plugin install https://github.com/hivefans/timeline_map/files/1030552
 metrics  aggregation中选择需要聚合的字段,buckets中选择X-Axis ==》Aggregation中选择Date Histogram，field中选择日期字段，interval中可以按照需要定义， 点击 Add sub-buckets，选择 Split Area，在Sub Aggregation中选择 Terms ，field中选择索引表中的省份字段，size根据需要定义，最后点击上边的 蓝色播放按钮 Apply Changes，就可以看到生成的时间轴趋势省市地图。
 (注： 省份字段中格式为  北京 山东 辽宁 河北  ，拼音格式为  beijing  shandong  liaoning hebei)
 
-
+![ScreenShot](https://raw.github.com/hivefans/timeline_map/master/timeline-map.png)
